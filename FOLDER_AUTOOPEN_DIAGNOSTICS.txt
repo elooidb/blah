@@ -1,0 +1,46 @@
+script.js:15:   art: folder('Art', 'C:\Portfolio\Art', [childFile('art-readme','README.note'), childFile('observational','observational.exe'), childFile('experimental','experimental.exe'), childFile('diary-donotreadthis','diary_DONOTREADTHIS.exe')]),
+script.js:16:   tattoo: folder('Tattoo', 'C:\Portfolio\Tattoo', [childFile('tattoo-flash-01','tattoo-flash-placeholder.png'), childFile('tattoo-piece-01','tattoo-piece-placeholder.png'), childFile('tattoo-instagram','instagram-link-placeholder.url')]),
+script.js:17:   'art-readme': { type:'doc', title:'README.note', address:'C:\Portfolio\Art\README.note', html:`<div class="file-preview doc-preview readme-note"><h2>README.note</h2><p>Hi there, you've stumbled onto my private collection of self-made artworks. This is a non-exhaustive list of drawings and free-time projects that I made, feel free to peruse.</p></div>` },
+script.js:21:   about: folder('About', 'C:\\Portfolio\\About', [childFile('curriculum-vitae','Curriculum Vitae.doc'), childFile('me','Me.png'), childFile('bio','bio.txt'), childFile('tools','tools-and-skills.txt')]),
+script.js:23:   'missing-skills': { type:'bsod', title:'Missing Skills', address:'C:\\Recycle Bin\\Missing Skills', html:`<div class="bsod-screen"><div class="bsod-title">Windows</div><p>A fatal exception 404 has occurred at PORTFOLIO:0000MISSING.</p><p><strong>Missing skills not found.</strong></p><p>The requested weakness could not be located. The designer may have moved it, renamed it, or replaced it with stubborn curiosity.</p><button class="bsod-back" type="button" data-close-bsod>← Back</button></div>` },
+script.js:25:   'curriculum-vitae': {type:'doc', title:'Curriculum Vitae.doc', address:'C:\\Portfolio\\About\\Curriculum Vitae.doc', asset:'assets/about/curriculum-vitae.doc', html:`<div class="file-preview doc-preview"><h2>Curriculum Vitae.doc</h2><p>This is a placeholder CV preview.</p><p>Replace <code>assets/about/curriculum-vitae.doc</code> with your real CV file.</p><a class="xp-action" href="assets/about/curriculum-vitae.doc" download>Download placeholder document</a></div>`},
+script.js:26:   me: {type:'image', title:'Me.png', address:'C:\\Portfolio\\About\\Me.png', asset:'assets/about/me.png', html:`<div class="file-preview image-preview"><img src="assets/about/me.png" alt="Placeholder portrait" /><p>Replace <code>assets/about/me.png</code> with your actual image.</p></div>`},
+script.js:42:   'tattoo-flash-01': imagePlaceholder('tattoo-flash-placeholder.png','assets/art-tattoo/tattoo-work/tattoo-flash-placeholder.png'),
+script.js:43:   'tattoo-piece-01': imagePlaceholder('tattoo-piece-placeholder.png','assets/art-tattoo/tattoo-work/tattoo-piece-placeholder.png'),
+script.js:44:   'tattoo-instagram': placeholder('instagram-link-placeholder.url','assets/art-tattoo/tattoo-work/instagram-link-placeholder.url','Placeholder for an Instagram link or embed.'),
+script.js:45:   'model-drawing-01': imagePlaceholder('model-drawing-01.png','assets/art-tattoo/drawings/model-drawings/model-drawing-01.png'),
+script.js:46:   'model-drawing-02': imagePlaceholder('model-drawing-02.png','assets/art-tattoo/drawings/model-drawings/model-drawing-02.png'),
+script.js:47:   'model-drawing-notes': placeholder('replace-with-model-drawings.txt','assets/art-tattoo/drawings/model-drawings/replace-with-model-drawings.txt'),
+script.js:48:   'sketch-01': imagePlaceholder('sketchbook-page-01.png','assets/art-tattoo/drawings/sketches-experiments/sketchbook-page-01.png'),
+script.js:49:   'sketch-02': imagePlaceholder('random-study-01.png','assets/art-tattoo/drawings/sketches-experiments/random-study-01.png'),
+script.js:50:   'sketch-notes': placeholder('replace-with-sketches.txt','assets/art-tattoo/drawings/sketches-experiments/replace-with-sketches.txt'),
+script.js:51:   bio: placeholder('bio.txt','assets/about/bio.txt','Write a short introduction here.'),
+script.js:52:   tools: placeholder('tools-and-skills.txt','assets/about/tools-and-skills.txt','List your tools, skills, and services here.')
+script.js:195:   const order=['work','freelance','art','tattoo','about','paint','missing-skills'];
+script.js:280:         openItem(icon.dataset.open);
+script.js:296: document.querySelectorAll('.start-contact-button,[data-open]').forEach(button=>{if(button.closest('.desktop-icons'))return;button.addEventListener('click',()=>{playSound('click');openItem(button.dataset.open);});});
+script.js:309: function openItem(id){
+script.js:328:   const clone=template.content.firstElementChild.cloneNode(true);
+script.js:370:     window.setTimeout(() => { if (!isMobileReadmeNoAutoOpen()) openItem("art-readme"); }, 250);
+script.js:373:     window.setTimeout(() => { if (!isMobileReadmeNoAutoOpen()) openItem("work-readme"); }, 250);
+script.js:389:   window.setTimeout(()=>{
+script.js:403:     overlay.setAttribute('aria-label','Missing Skills error screen');
+script.js:422:   setTimeout(()=>{
+script.js:432: function createWindowItem(item){const button=document.createElement('button');const isReadme=item.label==='README.note'||String(item.id).includes('readme');button.className=`desktop-icon icon-only-item ${item.type==='folder'?'folder':'document'} ${isReadme?'readme-important':''}`;button.dataset.name=item.label;button.innerHTML=`<span class="icon-art ${item.type==='folder'?'folder-art':fileIconClass(item.id)}"></span><span class="label">${item.label}</span>`;button.addEventListener('click',()=>{document.querySelectorAll('.window-content .desktop-icon.selected').forEach(el=>el.classList.remove('selected'));button.classList.add('selected');playSound('click');openItem(item.id);});return button;}
+script.js:468:     const first=pages.findIndex(page=>page.chapterIndex===chapterIndex);
+script.js:469:     renderPage(first>=0?first:0);
+script.js:490:   "Art & Tattoo": {
+script.js:492:     "description": "Tattoo work and drawing archive.",
+script.js:493:     "contains": "Tattoo Work, Drawings"
+script.js:495:   "About": {
+script.js:500:   "Missing Skills": {
+script.js:502:     "description": "Definitely not hiding any missing skills. Opens a dramatic blue screen.",
+script.js:528:     "contains": "Message about Waylay work and exploration links."
+script.js:568:     if (lower.includes("missing skills")) return "assets/icons/recycle-bin.svg";
+script.js:744: /* Mobile README pulse: stop after first interaction */
+script.js:844:     if (typeof window.openItem !== "function" || window.openItem.__readmeMobileWrapped) return false;
+script.js:845:     const originalOpenItem = window.openItem;
+script.js:846:     window.openItem = function(id){
+script.js:851:       return originalOpenItem.apply(this, arguments);
+script.js:853:     window.openItem.__readmeMobileWrapped = true;
+script.js:861:   setTimeout(() => clearInterval(interval), 3000);
